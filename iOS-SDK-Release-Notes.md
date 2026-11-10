@@ -6,6 +6,10 @@ The iOS SDK release notes describe recent improvements, fixes, and new features 
 
 [Go here to download the latest version of the iOS SDK.](SDK-Downloads)
 
+**November 09, 2026 - 12.1.0**
+
+- iPhone Duo support added
+
 **February 18, 2026 - 12.0.0**
 
 - Additional bug fixes and performance improvements.
