@@ -4,8 +4,8 @@ The Meridian Editor release notes describe recent improvements, fixes, and new f
 
 **Nov 16, 2026 - 5.8.0 \[FE\]**
 
--Fixed: Remove Default Floor Selection on Beacon and Placemark Pages.
--Fixed: Fix missing Inset shadow in inline search filter across all screens.
+- Fixed: Remove Default Floor Selection on Beacon and Placemark Pages.
+- Fixed: Fix missing Inset shadow in inline search filter across all screens.
 
 **Oct 21, 2026 - 4.22.0 \[BE\]**
 
