@@ -3,6 +3,7 @@
 The Meridian Editor release notes describe recent improvements, fixes, and new features for the Meridian Editor, the web-based tool used to manage Meridian-powered apps.
 
 **Nov 16, 2026 - 5.8.0 \[FE\]**
+
 -Fixed: Remove Default Floor Selection on Beacon and Placemark Pages.
 -Fixed: Fix missing Inset shadow in inline search filter across all screens.
 
