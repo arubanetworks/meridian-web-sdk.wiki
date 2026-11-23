@@ -1,10 +1,10 @@
 # Edit Beacon Settings
 
-On the Edit Beacon Settings page, you can change the settings for a specific Beacon. Specifically, you can change the Beacon’s type and set the power level for proximity Beacons.
+On the Edit Beacon Settings page, you can change the beacon name, location on a map, swap the beacon type between Location and Proximity, and see other information about the Beacon.
 
 ### Go to Edit Beacon Settings
 
-In the Beacons list, click anywhere in a row to go to that Beacon’s Edit Beacon Settings page.
+In the Beacons list, click anywhere in a row to go to that Beacon’s page. To edit the beacon type, click Edit Beacon Settings button. Don't forget to save your settings (button in the upper right corner) before exiting the page.
 
 ### Change a Beacon Name
 
@@ -13,18 +13,6 @@ On the Edit Beacon Settings page, you can change the Beacon name.
 > The Beacon name is searchable and is displayed in the Beacon List above its MAC address in the NAME column.
 
 In the NAME field, enter the name you’d like to use, and then click **Save**.
-
-### Edit Beacon Settings
-
-Complete these steps to edit a Beacon’s settings.
-
-1.  Click the **Edit Beacon Settings** button.
-2.  On the edit page, click the TYPE dropdown to choose *Location* or *Proximity*.
-3.  If it’s a proximity Beacon, click POWER LEVEL dropdown, and then choose *Low*, *Medium*, or *High*.
-4.  Click **Save**.
-5.  Click **Back to Beacon**.
-
-On the Edit Beacon Settings page, a banner shows when your change was made as well as its current status.
 
 ### Copy and Paste
 
@@ -66,9 +54,7 @@ Shows whether the Beacon is configured as a proximity or location Beacon.
 
 #### POWER LEVEL
 
-If it’s a proximity Beacon, it can be set to Low, Medium, or High.
-
-> Location Beacons are always set to High and the power level can’t be changed.
+The power level of the beacon. This should always be set to high and is no longer configurable.
 
 #### HARDWARE MODEL
 
@@ -94,11 +80,11 @@ The Beacon’s major/minor values. These are generated for the Beacon when it’
 
 #### RSSI (SIGNAL STRENGTH)
 
-The Beacon’s received signal strength indication (RSSI).
+The Beacon’s received signal strength indication (RSSI) when last observed.
 
 #### OBSERVED BY
 
-The unique ID of the last observer to have heard from the Beacon.
+An identifier of the last device that observed the beacon. Generally is an APs MAC address or a users email that used Battery Walkthrough mode on the Meridian Manager App recently.
 
 ### Map
 
