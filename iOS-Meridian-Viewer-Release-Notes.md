@@ -2,6 +2,10 @@
 
 The iOS AppMaker release notes describe recent improvements, fixes, and new features for iOS Meridian Viewer.
 
+**November 23, 2026 - 12.1.0**
+
+- iPhone Duo Support.
+
 **February 18, 2026 - 12.0.0**
 
 - Minor improvements and fixes.
