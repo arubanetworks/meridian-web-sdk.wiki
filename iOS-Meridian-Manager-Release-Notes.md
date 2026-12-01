@@ -4,6 +4,10 @@ The Meridian Manager App release notes describe recent improvements, fixes, and 
 
 ### Meridian Manager (iOS)
 
+**December 1, 2026 - 1.13.0**
+
+- iPhone Duo support.
+
 **February 18, 2026 - 1.12.0**
 
 - Bug fixes and performance improvements.
